@@ -6,18 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **381** | 0 | 381 | 0 | `2026-11-30` |
+| **382** | 0 | 382 | 0 | `2026-12-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [5. Number of islands
 POTD](./DSA/General/number-of-islands) | [CPP](./DSA/General/number-of-islands/solution.cpp) | ⚪ Unspecified | `General` | `2026-11-30` |
+| 0002 | [961. Shortest path in undirected graph with unit weights
+POTD](./DSA/Graphs/shortest-path-in-undirected-graph-with-unit-weights) | [CPP](./DSA/Graphs/shortest-path-in-undirected-graph-with-unit-weights/solution.cpp) | ⚪ Unspecified | `Graphs` | `2026-12-01` |
 
 ### 0 - 1 Knapsack Problem - GFG (1)
 
