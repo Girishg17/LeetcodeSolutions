@@ -1,19 +1,26 @@
 class Solution {
 public:
     bool canJump(vector<int>& nums) {
-        int n=nums.size();
-        vector<int>dp(n,0);
+        vector<int>dp(nums.size(),0);
         dp[0]=1;
-        for(int i=0;i<n;i++){
-            if(dp[i]!=0){
-                int j=1;
-                while(i+j<n && j<=nums[i]){
-                    dp[i+j]++;
-                    j++;
-                }
+        int j,k;
+        for(int i=0;i<nums.size();i++){
+            if(dp[i]<=0)continue;
+            k=0;
+            j=i+1;
+            while(k<nums[i] && j<nums.size()){
+                dp[j]++;
+                j++;
+                k++;
             }
+            
+            
         }
-        if(dp[n-1]>=1)return true;
-        return false;
+        for(auto &it:dp){
+            cout<<it<<",";
+        }
+        if(dp[nums.size()-1]==0)return false;
+        return true;
+        
     }
 };
